@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>None</fullName>
+        <default>false</default>
+        <label>None</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Package</fullName>
+        <default>false</default>
+        <label>Package</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Add-on</fullName>
+        <default>false</default>
+        <label>Add-on</label>
+    </standardValue>
+</StandardValueSet>

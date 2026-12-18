@@ -1,0 +1,50 @@
+=== Test Results
+TEST NAME                                                                             OUTCOME  MESSAGE  RUNTIME (MS)
+────────────────────────────────────────────────────────────────────────────────────  ───────  ───────  ────────────
+PrimeShineAgentActionsTest.agentUserCanQuoteAndBook                                   Pass              2217        
+PrimeShineAgentActionsTest.agentUserIsBlockedByBookingsItCannotSee                    Pass              1438        
+PrimeShineAgentActionsTest.biohazardMoldAndFloodAreDeclined                           Pass              15          
+PrimeShineAgentActionsTest.bookingIsAlwaysPendingOwnerApprovalWithPriceFromPriceBook  Pass              231         
+PrimeShineAgentActionsTest.declinedConditionSavesNothing                              Pass              39          
+PrimeShineAgentActionsTest.extremeConditionNeedsPhotoQuote                            Pass              114         
+PrimeShineAgentActionsTest.heavyConditionDoesNotChargeExteriorOnlyPackages            Pass              133         
+PrimeShineAgentActionsTest.luxuryCareAddsTenPercentAndRegularsPayNoDeposit            Pass              132         
+PrimeShineAgentActionsTest.mediumInteriorHeavyWithOdorInZone2                         Pass              143         
+PrimeShineAgentActionsTest.noWaterOrOutletMeansNoBooking                              Pass              32          
+PrimeShineAgentActionsTest.onlyTheOwnerCanConfirm                                     Pass              2395        
+PrimeShineAgentActionsTest.outsideAreaGoesToOwnerReviewWithoutAPrice                  Pass              184         
+PrimeShineAgentActionsTest.outsideServiceAreaHasNoInstantPrice                        Pass              106         
+PrimeShineAgentActionsTest.overlappingJobsAreBlockedIncludingTheBuffer                Pass              352         
+PrimeShineAgentActionsTest.pastOrUnreadableTimesAreRejected                           Pass              14          
+PrimeShineAgentActionsTest.quoteTellsTheAgentTodaysDate                               Pass              138         
+PrimeShineAgentActionsTest.roundsHalfUpAndPricesPetHairBySize                         Pass              136         
+PrimeShineAgentActionsTest.unknownServicesGetNoMadeUpPrice                            Pass              186         
+PrimeShineAgentActionsTest.unknownVehicleSizeIsRejected                               Pass              13          
+PrimeShineAgentActionsTest.weekdayMustMatchTheDate                                    Pass              201         
+
+
+=== Apex Code Coverage by Class
+CLASSES               PERCENT  UNCOVERED LINES        
+────────────────────  ───────  ───────────────────────
+GetDetailQuote        83%      87,89,90,91            
+PrimeShinePricing     97%      104,105,213,251        
+RequestDetailBooking  92%      119,121,122,153,154,...
+
+
+=== Test Setup Time by Test Class
+TEST SETUP METHOD NAME               SETUP TIME
+───────────────────────────────────  ──────────
+PrimeShineAgentActionsTest.makeData  501       
+
+
+=== Test Summary
+NAME                 VALUE                          
+───────────────────  ───────────────────────────────
+Outcome              Passed                         
+Tests Ran            21                             
+Pass Rate            100%                           
+Fail Rate            0%                             
+Skip Rate            0%                             
+Test Setup Time      501 ms                         
+Test Execution Time  8219 ms                        
+Test Total Time      8720 ms                        

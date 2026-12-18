@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Interior_Portion__c</fullName>
+    <label>Interior Portion</label>
+    <description>Small-vehicle price of the interior work. The heavy-condition surcharge is 25% of this.</description>
+    <precision>18</precision>
+    <scale>2</scale>
+    <required>false</required>
+    <type>Currency</type>
+</CustomField>

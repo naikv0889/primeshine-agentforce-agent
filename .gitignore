@@ -1,0 +1,18 @@
+.sf/
+.sfdx/
+node_modules/
+__pycache__/
+.DS_Store
+**/jsconfig.json
+**/.eslintrc.json
+
+# Raw logs stay local: they hold org details. Readable copies are in results/.
+evidence/
+
+# Personal notes
+INTERVIEW_NOTES.md
+BUILD_GUIDE.md
+
+# Written by `sf agent publish`, specific to one org
+force-app/main/default/aiAgents/
+force-app/main/default/aiAgentDefinitionVersions/

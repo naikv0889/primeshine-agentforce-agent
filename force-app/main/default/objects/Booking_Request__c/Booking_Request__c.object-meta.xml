@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Requests the agent sends to the owner. Private: the agent user cannot read other customers.</description>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+    <externalSharingModel>Private</externalSharingModel>
+    <label>Booking Request</label>
+    <nameField>
+        <displayFormat>BR-{0000}</displayFormat>
+        <label>Booking Number</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>Booking Requests</pluralLabel>
+    <sharingModel>Private</sharingModel>
+</CustomObject>
