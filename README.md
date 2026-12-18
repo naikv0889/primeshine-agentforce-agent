@@ -4,11 +4,6 @@ An Agentforce agent that prices mobile car-detailing jobs and takes booking requ
 
 ![The live agent quoting $150 in Agentforce Builder, with the trace showing the get quote action](docs/builder-live-quote.jpg)
 
-> [!NOTE]
-> This runs in a free Salesforce Developer Edition org for testing. It has no real customers, and all names, ZIP lists and bookings are samples.
->
-> I chose the idea, and the prices and rules come from my business. I directed Claude Code, which wrote the Apex, the agent script and the tests, and ran and graded the test conversations.
-
 ## How it works
 
 1. The customer says what they drive and what they want done.
